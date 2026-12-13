@@ -1,6 +1,6 @@
 import React from 'react';
 import './App.css';
-import { BrowserRouter as Router, Route } from 'react-router-dom';
+import { HashRouter as Router, Route } from 'react-router-dom';
 import { Box, Grommet } from 'grommet';
 import GameTitle from '../components/GameTitle';
 import MainContainer from './MainContainer';
